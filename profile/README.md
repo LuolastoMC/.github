@@ -6,3 +6,7 @@ https://discord.gg/HKA2F6YUGW
 
 YouTube -kanava:
 https://www.youtube.com/@LuolastoMC
+
+Liittymisohjeet:
+IP: 37.27.218.136
+Bedrock-portti: 19132
